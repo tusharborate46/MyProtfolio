@@ -1,306 +1,296 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tushar Borate — B.Tech Student & Developer</title>
-<meta name="description" content="Tushar Borate — B.Tech student at MMCOE Pune, passionate about technology, software development and building real-world solutions.">
+<meta charset="utf-8">
+<title>Tushar Borate | Full-Stack Developer &amp; Data Analyst</title>
+<meta name="claude:search" content="Personal portfolio website of Tushar Borate, a computer engineering student and full-stack developer from Pune. Sections cover about, experience, education, projects, skills and contact. Styled in blue and yellow with a light and dark theme. Similar to a developer résumé site or personal landing page.">
+<meta name="description" content="Portfolio of Tushar Borate: Computer Engineering student, full-stack developer and data analyst from Pune.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>document.documentElement.className+=' js'</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=DM+Serif+Display:ital@0;1&family=Space+Mono&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Sora:wght@600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F6F8FF;--bg2:#EAF0FF;--card:#fff;--tx:#0B1B3F;--mut:#4A5B80;--line:#D5DFF5;--blue:#1D4ED8;--blue2:#3B82F6;--yel:#FFC21A;--yelt:#8A5A00;--hdr:rgba(246,248,255,.86);--shadow:0 14px 34px rgba(29,78,216,.14);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#070D22;--bg2:#0B1433;--card:#0F1A3D;--tx:#EAF0FF;--mut:#9FB0D6;--line:#1E2E5E;--blue:#7DA9FF;--yelt:#FFC21A;--hdr:rgba(7,13,34,.86);--shadow:0 14px 34px rgba(0,0,0,.45);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#070D22;--bg2:#0B1433;--card:#0F1A3D;--tx:#EAF0FF;--mut:#9FB0D6;--line:#1E2E5E;--blue:#7DA9FF;--yelt:#FFC21A;--hdr:rgba(7,13,34,.86);--shadow:0 14px 34px rgba(0,0,0,.45);color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--hdr);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+h1,h2,h3,p,ul{margin:0}
+h1,h2,h3{font-family:Sora,Inter,system-ui,sans-serif;line-height:1.15;letter-spacing:-.02em}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--hdr);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.logo{font:800 21px Sora,sans-serif}.logo b{color:var(--yel)}
+nav ul{display:flex;gap:4px;list-style:none;padding:0}
+nav a{display:block;padding:8px 14px;border-radius:99px;font-size:14px;font-weight:500;color:var(--mut);transition:.2s}
+nav a:hover,nav a.on{color:var(--tx);background:var(--bg2)}
+nav a.on{box-shadow:inset 0 -2px 0 var(--yel)}
+.tools{display:flex;gap:8px}
+.ib{width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--tx);cursor:pointer;font-size:17px;display:grid;place-items:center}
+.ib:hover{border-color:var(--blue2)}
+.menu{display:none}
+@media(max-width:760px){.menu{display:grid}nav{position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);display:none;padding:10px 22px}nav.open{display:block}nav ul{flex-direction:column}}
+.hero{position:relative;padding:92px 0 72px;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(80px);opacity:.34;animation:float 12s ease-in-out infinite}
+.hero::before{width:420px;height:420px;background:var(--blue2);top:-130px;left:-110px}
+.hero::after{width:340px;height:340px;background:var(--yel);right:-80px;bottom:-70px;animation-delay:-6s}
+@keyframes float{50%{transform:translate(30px,24px) scale(1.08)}}
+.grid{position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:radial-gradient(ellipse at center,#000 25%,transparent 75%);mask-image:radial-gradient(ellipse at center,#000 25%,transparent 75%);opacity:.55}
+.hero .wrap{position:relative;z-index:1}
+.hg{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+@media(max-width:900px){.hg{grid-template-columns:1fr}}
+.pill{display:inline-flex;gap:8px;align-items:center;padding:6px 14px;border:1px solid var(--line);background:var(--card);border-radius:99px;font-size:13px;font-weight:600;color:var(--mut)}
+.pill i{width:8px;height:8px;border-radius:50%;background:#22C55E;box-shadow:0 0 0 4px rgba(34,197,94,.22)}
+h1{font-size:clamp(42px,7vw,74px);font-weight:800;margin:18px 0 12px}
+.grad{background:linear-gradient(90deg,var(--blue2),var(--yel));-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font:600 clamp(18px,2.6vw,24px) Sora,sans-serif;color:var(--blue);min-height:1.5em;transition:opacity .3s}
+.lead{color:var(--mut);max-width:560px;margin:16px 0 28px;font-size:17px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:12px;font-weight:600;font-size:15px;border:1px solid transparent;transition:.2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.p{background:var(--yel);color:#0B1B3F;box-shadow:0 8px 22px rgba(255,194,26,.38)}
+.btn.g{border-color:var(--line);background:var(--card)}
+.btn.g:hover{border-color:var(--blue2)}
+.code{background:#0B1433;color:#DCE6FF;border-radius:18px;border:1px solid #1E2E5E;box-shadow:var(--shadow);font:13.5px/1.85 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow:hidden}
+.bar{display:flex;gap:7px;padding:12px 16px;background:#0F1A3D;border-bottom:1px solid #1E2E5E}
+.bar i{width:11px;height:11px;border-radius:50%;background:#FF5F57}.bar i:nth-child(2){background:#FEBC2E}.bar i:nth-child(3){background:#28C840}
+.code pre{margin:0;padding:18px 20px;white-space:pre-wrap;overflow-x:auto;font:inherit}
+.k{color:#7DA9FF}.s{color:#FFC21A}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
+@media(max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;text-align:center}
+.stat b{display:block;font:800 30px Sora,sans-serif;color:var(--blue)}
+.stat span{font-size:13px;color:var(--mut)}
+section{padding:84px 0}
+.alt{background:var(--bg2)}
+.eyebrow{font:700 13px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--yelt)}
+.eyebrow::before{content:"";display:inline-block;width:28px;height:3px;background:var(--yel);margin-right:10px;vertical-align:middle;border-radius:2px}
+h2{font-size:clamp(28px,4vw,40px);margin:10px 0 36px}
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start}
+@media(max-width:900px){.about{grid-template-columns:1fr}}
+.about p{color:var(--mut);font-size:17px}.about p+p{margin-top:16px}
+.about strong{color:var(--tx)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;transition:.25s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-6px);border-color:var(--blue2);box-shadow:var(--shadow)}
+.card::before{content:"";position:absolute;left:0;top:0;height:3px;width:0;background:linear-gradient(90deg,var(--blue2),var(--yel));transition:width .35s}
+.card:hover::before{width:100%}
+.card h3{font-size:19px;margin:8px 0}
+.card p{color:var(--mut);font-size:15px}
+.num{font:800 13px Sora,sans-serif;color:var(--yelt);letter-spacing:.08em}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tag{padding:4px 11px;border-radius:99px;font-size:12.5px;font-weight:600;background:var(--bg2);color:var(--blue);border:1px solid var(--line)}
+.alt .tag{background:var(--bg)}
+.more{display:inline-block;margin-top:16px;font-weight:600;font-size:14px;color:var(--blue)}
+.more:hover{color:var(--yelt)}
+.stack{display:grid;gap:16px}
+.mini{display:flex;gap:16px;align-items:flex-start;padding:18px 20px}
+.mini .ic{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;font:800 16px Sora,sans-serif}
+.mini:nth-child(2) .ic{background:var(--yel);color:#0B1B3F}
+.mini h3{font-size:16px;margin:0 0 4px}
+.tl{border-left:2px solid var(--line);margin-left:8px;display:grid;gap:24px;padding-left:28px}
+.job{position:relative}
+.job::before{content:"";position:absolute;left:-37px;top:30px;width:16px;height:16px;border-radius:50%;background:var(--yel);border:3px solid var(--bg2);box-shadow:0 0 0 2px var(--yel)}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;align-items:baseline}
+.date{font-size:13px;font-weight:600;color:var(--yelt)}
+.org{color:var(--blue);font-weight:600;font-size:15px;margin-bottom:10px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.skills .tags{margin-top:12px}
+.skills h3{font-size:17px}
+.cta{position:relative;overflow:hidden;text-align:center;color:#fff;padding:60px 24px;border-radius:26px;background:linear-gradient(135deg,#1D4ED8,#0B2A8A)}
+.cta::after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:var(--yel);opacity:.22;filter:blur(70px);right:-60px;bottom:-110px}
+.cta>*{position:relative;z-index:1}
+.cta h2{margin:10px 0 12px;color:#fff}
+.cta p{color:#D6E2FF;max-width:520px;margin:0 auto 28px}
+.cta .eyebrow{color:#FFC21A}
+.cta .btns{justify-content:center}
+.cta .btn.g{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+.cta .btn.g:hover{border-color:#fff}
+footer{padding:28px 0 36px;text-align:center;color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
+footer a{color:var(--blue);font-weight:600}
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;transform:none}}
+</style>
 </head>
 <body>
-
-<!-- Cursor -->
-<div class="cursor-dot" id="cursorDot"></div>
-<div class="cursor-ring" id="cursorRing"></div>
-
-<!-- Background Orbs -->
-<div class="orb orb-1"></div>
-<div class="orb orb-2"></div>
-
-<!-- NAV -->
-<nav id="mainNav">
-  <a href="#home" class="nav-logo">Tushar<span>.</span></a>
-  <ul class="nav-links">
-    <li><a href="#home" id="nav-home">Home</a></li>
-    <li><a href="#about" id="nav-about">About</a></li>
-    <li><a href="#skills" id="nav-skills">Skills</a></li>
-    <li><a href="#blog" id="nav-blog">Projects</a></li>
-    <li><a href="#contact" class="nav-cta" id="nav-contact">Contact</a></li>
-  </ul>
+<header>
+<div class="wrap nav">
+<a class="logo" href="#home" aria-label="Tushar Borate, home">TB<b>.</b></a>
+<nav id="nav" aria-label="Main">
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
 </nav>
-
-<!-- HOME -->
-<section id="home">
-  <div class="hero-left">
-    <div class="hero-badge">B.Tech Student · MMCOE Pune</div>
-    <h1 class="hero-name">
-      Hello, I'm<br>
-      <span class="line-2">Tushar Borate.</span>
-    </h1>
-    <p class="hero-desc">
-      A passionate engineering student exploring technology, building real-world projects, and growing every day at Marathwada Mitra Mandal's College of Engineering, Pune.
-    </p>
-    <div class="hero-actions">
-      <a href="#about" class="btn-primary" id="hero-btn-about">
-        About Me
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-      </a>
-      <a href="#blog" class="btn-secondary" id="hero-btn-projects">
-        View Projects
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-      </a>
-    </div>
-  </div>
-
-  <div class="hero-right">
-    <div class="avatar-card">
-      <img src="myprofile.jpeg" alt="Tushar Borate">
-      <div class="avatar-glow"></div>
-      <span class="avatar-card-label">Tushar Borate · MMCOE · Pune</span>
-    </div>
-    <div class="stats-row">
-      <div class="stat-card">
-        <div class="stat-val">B.Tech</div>
-        <div class="stat-lbl">Degree Pursuing</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-val">MMCOE</div>
-        <div class="stat-lbl">Pune, Maharashtra</div>
-      </div>
-    </div>
-  </div>
-
-  <div class="scroll-hint">
-    <div class="scroll-line"></div>
-    Scroll
-  </div>
+<div class="tools">
+<button class="ib" id="theme" type="button" aria-label="Toggle light or dark theme">☾</button>
+<button class="ib menu" id="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
+</div>
+</div>
+</header>
+<main>
+<section class="hero" id="home">
+<div class="grid"></div>
+<div class="wrap">
+<div class="hg">
+<div>
+<span class="pill"><i></i> Pune, Maharashtra · Interning at CIVIME &amp; Brilliant Info Systems</span>
+<h1>Hi, I’m <span class="grad">Tushar Borate</span></h1>
+<p class="role" id="role">Computer Engineering Student</p>
+<p class="lead">I build responsive web apps, explore AI/ML and work with data, with a focus on practical, privacy-conscious solutions that solve real-world problems.</p>
+<div class="btns">
+<a class="btn p" href="#projects">View my work →</a>
+<a class="btn g" href="https://github.com/tusharborate46" target="_blank" rel="noopener noreferrer">GitHub</a>
+<a class="btn g" href="https://www.linkedin.com/in/tushar-borate-ba7a792b6" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+</div>
+</div>
+<div class="code" aria-hidden="true">
+<div class="bar"><i></i><i></i><i></i></div>
+<pre><span class="k">const</span> tushar = {
+  role: <span class="s">"Computer Engineering Student"</span>,
+  interning: [<span class="s">"CIVIME"</span>, <span class="s">"Brilliant Info Systems"</span>],
+  stack: [<span class="s">"React"</span>, <span class="s">"Node.js"</span>, <span class="s">"MySQL"</span>],
+  exploring: [<span class="s">"AI/ML"</span>, <span class="s">"IoT"</span>, <span class="s">"Mesh networks"</span>],
+  building: <span class="s">"privacy-first tech"</span>
+};</pre>
+</div>
+</div>
+<div class="stats">
+<div class="stat rv"><b>8.39</b><span>CGPA</span></div>
+<div class="stat rv"><b>5</b><span>Projects built</span></div>
+<div class="stat rv"><b>2</b><span>Active internships</span></div>
+<div class="stat rv"><b>2028</b><span>Expected graduation</span></div>
+</div>
+</div>
 </section>
 
-<div class="divider-line"></div>
-
-<!-- ABOUT -->
 <section id="about">
-  <div class="section-wrap">
-    <div class="about-sticky reveal">
-      <div class="section-label">01 — About Me</div>
-      <h2 class="section-heading">Education,<br>Skills &amp;<br><em>Interests.</em></h2>
-    </div>
-    <div>
-      <p class="about-body reveal reveal-delay-1">
-        I am Tushar Borate, a B.Tech student at Marathwada Mitra Mandal's College of Engineering (MMCOE), Pune. I am passionate about technology and committed to learning, building, and growing as an engineer. I enjoy working on real-world problems and turning ideas into solutions through code.
-      </p>
-
-      <div class="info-grid reveal reveal-delay-2">
-        <div class="info-item">
-          <div class="info-key">Degree</div>
-          <div class="info-val">Bachelor of Technology</div>
-        </div>
-        <div class="info-item">
-          <div class="info-key">College</div>
-          <div class="info-val">MMCOE, Pune</div>
-        </div>
-        <div class="info-item">
-          <div class="info-key">Location</div>
-          <div class="info-val">Pune, Maharashtra</div>
-        </div>
-        <div class="info-item">
-          <div class="info-key">Status</div>
-          <div class="info-val">Currently Enrolled</div>
-        </div>
-      </div>
-
-      <p class="about-body reveal reveal-delay-3">
-        My interests span across software development, problem-solving, and staying up to date with the latest trends in technology. Outside academics, I enjoy collaborative projects and exploring new tools and frameworks.
-      </p>
-    </div>
-  </div>
+<div class="wrap about">
+<div class="rv">
+<span class="eyebrow">About</span>
+<h2>Learning by building real things</h2>
+<p>I’m a <strong>Computer Engineering student</strong> at Marathwada Mitra Mandal College of Engineering, Pune, growing my skills in full-stack development and artificial intelligence &amp; machine learning through hands-on projects.</p>
+<p>I like exploring how modern technology can solve real-world problems, from web applications and AI/ML systems to IoT solutions and offline mesh networking, always with privacy in mind.</p>
+</div>
+<div class="stack rv">
+<div class="card mini"><div class="ic">&lt;/&gt;</div><div><h3>Full-Stack Web</h3><p>Responsive interfaces and APIs with React, Node.js, Express, MySQL and MongoDB.</p></div></div>
+<div class="card mini"><div class="ic">AI</div><div><h3>Data &amp; AI/ML</h3><p>Cleaning and analysing data, building reports and exploring AI/ML systems.</p></div></div>
+<div class="card mini"><div class="ic">IoT</div><div><h3>IoT &amp; Offline Mesh</h3><p>Embedded sensors and BLE networking that keep working without internet.</p></div></div>
+</div>
+</div>
 </section>
 
-<div class="divider-line"></div>
-
-<!-- SKILLS -->
-<section id="skills">
-  <div class="section-wrap">
-    <div class="reveal">
-      <div class="section-label">02 — Skills</div>
-      <h2 class="section-heading">What I<br>know &amp; <em>use.</em></h2>
-    </div>
-    <div class="skills-grid">
-      <div class="skill-card reveal reveal-delay-1">
-        <span class="skill-icon">💻</span>
-        <div class="skill-name">Programming Languages</div>
-        <div class="skill-tags">
-          <span class="skill-tag">C</span>
-          <span class="skill-tag">C++</span>
-          <span class="skill-tag">Python</span>
-          <span class="skill-tag">Java</span>
-        </div>
-      </div>
-      <div class="skill-card reveal reveal-delay-2">
-        <span class="skill-icon">🌐</span>
-        <div class="skill-name">Web Development</div>
-        <div class="skill-tags">
-          <span class="skill-tag">HTML</span>
-          <span class="skill-tag">CSS</span>
-          <span class="skill-tag">JavaScript</span>
-          <span class="skill-tag">WordPress</span>
-        </div>
-      </div>
-      <div class="skill-card reveal reveal-delay-3">
-        <span class="skill-icon">🛠️</span>
-        <div class="skill-name">Tools &amp; Platforms</div>
-        <div class="skill-tags">
-          <span class="skill-tag">Git</span>
-          <span class="skill-tag">GitHub</span>
-          <span class="skill-tag">VS Code</span>
-          <span class="skill-tag">Linux</span>
-        </div>
-      </div>
-      <div class="skill-card reveal reveal-delay-1">
-        <span class="skill-icon">📚</span>
-        <div class="skill-name">Core Subjects</div>
-        <div class="skill-tags">
-          <span class="skill-tag">Data Structures</span>
-          <span class="skill-tag">DBMS</span>
-          <span class="skill-tag">OOP</span>
-          <span class="skill-tag">Networking</span>
-          <span class="skill-tag">OS</span>
-        </div>
-      </div>
-      <div class="skill-card reveal reveal-delay-2">
-        <span class="skill-icon">🤝</span>
-        <div class="skill-name">Soft Skills</div>
-        <div class="skill-tags">
-          <span class="skill-tag">Teamwork</span>
-          <span class="skill-tag">Communication</span>
-          <span class="skill-tag">Problem Solving</span>
-        </div>
-      </div>
-      <div class="skill-card reveal reveal-delay-3">
-        <span class="skill-icon">🎯</span>
-        <div class="skill-name">Interests</div>
-        <div class="skill-tags">
-          <span class="skill-tag">Open Source</span>
-          <span class="skill-tag">AI / ML</span>
-          <span class="skill-tag">Hackathons</span>
-          <span class="skill-tag">Tech Blogs</span>
-        </div>
-      </div>
-    </div>
-  </div>
+<section class="alt" id="experience">
+<div class="wrap">
+<span class="eyebrow">Experience &amp; Education</span>
+<h2>Where I’m learning and contributing</h2>
+<div class="tl">
+<div class="job rv"><div class="card">
+<div class="top"><h3>Team Lead &amp; Frontend Developer Intern</h3><span class="date">Dec 2026 – Present</span></div>
+<p class="org">CIVIME · Remote</p>
+<p>Leading the web development team by assigning tasks, coordinating members and tracking project progress, while building responsive, user-friendly interfaces with HTML, CSS, Node.js, JavaScript and React.</p>
+<div class="tags"><span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">HTML &amp; CSS</span><span class="tag">Team Leadership</span></div>
+</div></div>
+<div class="job rv"><div class="card">
+<div class="top"><h3>Data Analyst &amp; Digital Marketing Intern</h3><span class="date">Dec 2026 – Present</span></div>
+<p class="org">Brilliant Info Systems Pvt. Ltd. · Onsite</p>
+<p>Collecting, cleaning and analysing business data to support reporting and data-driven decisions. Preparing structured reports and visual summaries, with hands-on work in SEO audits, keyword research, competitor analysis and digital marketing strategy.</p>
+<div class="tags"><span class="tag">Data Analysis</span><span class="tag">Reporting</span><span class="tag">SEO Audits</span><span class="tag">Keyword Research</span><span class="tag">Competitor Analysis</span></div>
+</div></div>
+<div class="job rv"><div class="card">
+<div class="top"><h3>B.Tech, Computer Engineering</h3><span class="date">Expected 2028</span></div>
+<p class="org">Marathwada Mitra Mandal College of Engineering, Pune</p>
+<p>Currently holding a CGPA of 8.39, with coursework in Digital Business and DBMS.</p>
+</div></div>
+</div>
+</div>
 </section>
 
-<div class="divider-line"></div>
-
-<!-- PROJECTS / BLOG -->
-<section id="blog">
-  <div class="section-wrap">
-    <div class="blog-sticky reveal">
-      <div class="section-label">03 — Projects</div>
-      <h2 class="section-heading">My<br><em>Projects.</em></h2>
-      <p class="section-sub">Sharing what I learn, build, and experience as a B.Tech student at MMCOE.</p>
-    </div>
-
-    <div class="posts-list">
-      <div class="post-item reveal">
-         <div class="post-num">01</div>
-    <div>
-      <div class="post-cat">Web Development</div>
-      <div class="post-title">Student Achievement Wall of Fame</div>
-      <p class="post-excerpt">
-        A web portal to manage, display, and showcase student achievements in an organized and interactive way.
-      </p>
-      <div class="post-date">Node.js • MySQL • HTML/CSS/JS</div>
-    </div>
-  </div>
-
-  <div class="post-item">
-    <div class="post-num">02</div>
-    <div>
-      <div class="post-cat">IoT Project</div>
-      <div class="post-title">Gesture Recognition Device</div>
-      <p class="post-excerpt">
-        An IoT device that detects and interprets real-time hand gestures using sensors and a microcontroller.
-      </p>
-      <div class="post-date">Sensors • Microcontroller • Embedded C</div>
-    </div>
-  </div>
-
-  <div class="post-item">
-    <div class="post-num">03</div>
-    <div>
-      <div class="post-cat">AI / Web Application</div>
-      <div class="post-title">WFH-WatchFace</div>
-      <p class="post-excerpt">
-        A privacy-first Work From Home employee monitoring system using local face recognition.
-      </p>
-      <div class="post-date">HTML • CSS • JavaScript</div>
-    </div>
-  </div>
-
-  <div class="post-item">
-    <div class="post-num">04</div>
-    <div>
-      <div class="post-cat">Networking Project</div>
-      <div class="post-title">Resilient Offline Mesh Communication Protocol</div>
-      <p class="post-excerpt">
-        A BLE-based offline mesh network that securely relays messages between nearby Android devices until internet becomes available.
-      </p>
-      <div class="post-date">HTML • Java • Kotlin</div>
-    </div>
-  </div>
-
-  <div class="post-item">
-    <div class="post-num">05</div>
-    <div>
-      <div class="post-cat">DBMS Project</div>
-      <div class="post-title">Anki Clone</div>
-      <p class="post-excerpt">
-        An Anki-inspired flashcard learning application that helps users create, manage, and study flashcards.
-      </p>
-      <div class="post-date">HTML • CSS • Java • JavaScript</div>
-    </div>
-  </div>
-  </div>
+<section id="projects">
+<div class="wrap">
+<span class="eyebrow">Projects</span>
+<h2>Selected work</h2>
+<div class="cards">
+<article class="card rv"><span class="num">01</span><h3>WFH-WatchFace</h3><p>A privacy-first work-from-home monitoring system that verifies employee presence with client-side face recognition, without storing images or video. Backend migrated to Supabase and cross-platform setup issues resolved.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Supabase</span></div><a class="more" href="https://github.com/tusharborate46?tab=repositories" target="_blank" rel="noopener noreferrer">View on GitHub →</a></article>
+<article class="card rv"><span class="num">02</span><h3>Resilient Offline Mesh Protocol</h3><p>A BLE-based offline mesh network that securely relays messages between nearby Android devices until internet connectivity becomes available.</p><div class="tags"><span class="tag">Java</span><span class="tag">Kotlin</span><span class="tag">HTML</span><span class="tag">BLE</span></div><a class="more" href="https://github.com/tusharborate46?tab=repositories" target="_blank" rel="noopener noreferrer">View on GitHub →</a></article>
+<article class="card rv"><span class="num">03</span><h3>Gesture Recognition Device</h3><p>An IoT device that detects real-time hand gestures using embedded sensors and microcontroller programming.</p><div class="tags"><span class="tag">Sensors</span><span class="tag">Microcontroller</span><span class="tag">Embedded C</span></div><a class="more" href="https://github.com/tusharborate46?tab=repositories" target="_blank" rel="noopener noreferrer">View on GitHub →</a></article>
+<article class="card rv"><span class="num">04</span><h3>Student Achievement Wall of Fame</h3><p>A web portal to manage and showcase student achievements, backed by a MySQL data layer.</p><div class="tags"><span class="tag">Node.js</span><span class="tag">MySQL</span><span class="tag">HTML/CSS/JS</span></div><a class="more" href="https://github.com/tusharborate46?tab=repositories" target="_blank" rel="noopener noreferrer">View on GitHub →</a></article>
+<article class="card rv"><span class="num">05</span><h3>Anki Clone</h3><p>An Anki-inspired flashcard learning app built as a DBMS academic project, letting users create, manage and study flashcards.</p><div class="tags"><span class="tag">Java</span><span class="tag">JavaScript</span><span class="tag">HTML</span><span class="tag">CSS</span></div><a class="more" href="https://github.com/tusharborate46?tab=repositories" target="_blank" rel="noopener noreferrer">View on GitHub →</a></article>
+</div>
+</div>
 </section>
 
-<div class="divider-line"></div>
+<section class="alt" id="skills">
+<div class="wrap">
+<span class="eyebrow">Skills</span>
+<h2>Tools I work with</h2>
+<div class="skills">
+<div class="card rv"><h3>Languages</h3><div class="tags"><span class="tag">Java</span><span class="tag">Python</span><span class="tag">C</span><span class="tag">C++</span></div></div>
+<div class="card rv"><h3>Web</h3><div class="tags"><span class="tag">JavaScript</span><span class="tag">HTML5</span><span class="tag">CSS3</span></div></div>
+<div class="card rv"><h3>Frameworks &amp; Libraries</h3><div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">Express</span></div></div>
+<div class="card rv"><h3>Databases</h3><div class="tags"><span class="tag">MySQL</span><span class="tag">MongoDB</span><span class="tag">Supabase</span></div></div>
+<div class="card rv"><h3>Tools</h3><div class="tags"><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">VS Code</span></div></div>
+<div class="card rv"><h3>AI Tools</h3><div class="tags"><span class="tag">Claude</span><span class="tag">Gemini</span><span class="tag">ChatGPT</span><span class="tag">KIMI</span><span class="tag">DeepSeek</span></div></div>
+</div>
+</div>
+</section>
 
-<!-- CONTACT -->
 <section id="contact">
-  <div class="section-wrap">
-    <div class="reveal">
-      <div class="section-label" style="justify-content:center;">04 — Contact</div>
-    </div>
-    <h2 class="contact-big reveal reveal-delay-1">Let's connect<br>&amp; <em>collaborate.</em></h2>
-    <p class="contact-sub reveal reveal-delay-2">Open to internships, projects, collaborations, and conversations about tech.</p>
-    <a href="mailto:boratetushar46@gmail.com" class="contact-email-link reveal reveal-delay-2">boratetushar46@gmail.com</a>
-    <div class="social-row reveal reveal-delay-3">
-      <a href="https://www.linkedin.com/in/tushar-borate-ba7a792b6" class="social-link" id="social-linkedin" target="_blank" rel="noopener">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
-        LinkedIn
-      </a>
-      <a href="https://www.github.com/tusharborate46" class="social-link" id="social-github" target="_blank" rel="noopener">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-        GitHub
-      </a>
-      <a href="#" class="social-link" id="social-twitter">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
-        Twitter
-      </a>
-    </div>
-  </div>
+<div class="wrap">
+<div class="cta rv">
+<span class="eyebrow">Contact</span>
+<h2>Let’s build something together</h2>
+<p>Have a project, an opportunity or just a question? My inbox is always open.</p>
+<div class="btns">
+<a class="btn p" href="mailto:boratetushar46@gmail.com">Email me</a>
+<a class="btn g" href="https://www.linkedin.com/in/tushar-borate-ba7a792b6" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<a class="btn g" href="https://github.com/tusharborate46" target="_blank" rel="noopener noreferrer">GitHub</a>
+</div>
+</div>
+</div>
 </section>
-
+</main>
 <footer>
-  <span>© 2025 Tushar Borate</span>
-  <span>B.Tech · MMCOE Pune</span>
-  <span>Built with <span style="color:var(--accent)">♥</span> &amp; code</span>
+<div class="wrap">© <span id="yr">2026</span> Tushar Borate · Pune, India · Built with HTML, CSS and JavaScript · <a href="https://github.com/tusharborate46/MyProtfolio" target="_blank" rel="noopener noreferrer">Source</a></div>
 </footer>
-
-<script src="script.js"></script>
+<script>
+(function(){
+var d=document,r=d.documentElement;
+function $(s){return d.querySelector(s)}
+function $$(s){return Array.prototype.slice.call(d.querySelectorAll(s))}
+try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){r.setAttribute('data-theme',t)}}catch(e){}
+var tb=$('#theme');
+function isDark(){var a=r.getAttribute('data-theme');return a?a==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches}
+function icon(){if(tb){tb.textContent=isDark()?'☀':'☾'}}
+icon();
+if(tb){tb.addEventListener('click',function(){var n=isDark()?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}icon()})}
+var m=$('#menu'),nv=$('#nav');
+if(m&&nv){
+m.addEventListener('click',function(){var o=nv.classList.toggle('open');m.setAttribute('aria-expanded',String(o))});
+nv.addEventListener('click',function(e){if(e.target.tagName==='A'){nv.classList.remove('open');m.setAttribute('aria-expanded','false')}});
+}
+var rv=$$('.rv'),hasIO='IntersectionObserver' in window;
+if(hasIO){
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+rv.forEach(function(x){io.observe(x)});
+var links=$$('nav a'),so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(l){l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});
+$$('main section[id]').forEach(function(s){so.observe(s)});
+}else{rv.forEach(function(x){x.classList.add('in')})}
+var ro=$('#role'),rs=['Computer Engineering Student','Full-Stack Developer','Data Analyst','AI/ML Enthusiast'],i=0;
+if(ro&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+setInterval(function(){ro.style.opacity=0;setTimeout(function(){i=(i+1)%rs.length;ro.textContent=rs[i];ro.style.opacity=1},300)},2600);
+}
+var y=$('#yr');if(y){y.textContent=new Date().getFullYear()}
+})();
+</script>
 </body>
 </html>
